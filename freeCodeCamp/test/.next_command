@@ -53,3 +53,5 @@ cd /workspace/project/freeCodeCamp/test
 test
 pwd
 ls --color=auto
+test
+cd ..
