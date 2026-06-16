@@ -46,3 +46,4 @@ freeCodeCamp
 cd /workspace/project/freeCodeCamcd
 freeCodeCamp
 pwd
+ls --color=auto
