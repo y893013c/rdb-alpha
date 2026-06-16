@@ -42,3 +42,7 @@ echo hello terminal
 pwd
 ls --color=auto
 cd freeCodeCamp
+freeCodeCamp
+cd /workspace/project/freeCodeCamcd
+freeCodeCamp
+pwd
