@@ -48,3 +48,7 @@ freeCodeCamp
 pwd
 ls --color=auto
 cd test
+__vsc_prompt_cmd_original
+cd /workspace/project/freeCodeCamp/test
+test
+pwd
